@@ -1,0 +1,168 @@
+{
+  "category": "Escolar",
+  "approved_date": "2026-11-26",
+  "products": [
+    {
+      "sku": "ES-001",
+      "name": "Estojo Escolar Compacto",
+      "product_type": "Estojo",
+      "colors": [
+        "Azul"
+      ],
+      "size": "Pequeno",
+      "capacity": null,
+      "price": "29.90",
+      "stock": 20,
+      "description": "Estojo escolar compacto azul com fechamento por zíper e um compartimento.",
+      "characteristics": "Um compartimento; fechamento por zíper",
+      "is_active": true,
+      "image_filename": "es-001.webp",
+      "prompt": "Use case: product-mockup. ONE individual photorealistic e-commerce product photo: one SMALL BLUE soft fabric pencil case with one zipper compartment, closed. Entire single unbranded product centered in three-quarter view, fills 78% of square frame, pure white seamless background, soft upper-left studio light, delicate contact shadow. Consistent professional commercial packshot. No extra items, no text, no logo, no brand, no watermark, no copyrighted characters, no collage. Faithfully show the specified color, type, compartments and wheel count.",
+      "brand": "Urban Way"
+    },
+    {
+      "sku": "ES-002",
+      "name": "Estojo Escolar Duplo",
+      "product_type": "Estojo",
+      "colors": [
+        "Lilás"
+      ],
+      "size": "Médio",
+      "capacity": null,
+      "price": "44.90",
+      "stock": 15,
+      "description": "Estojo escolar lilás de tamanho médio com dois compartimentos com zíper.",
+      "characteristics": "Dois compartimentos; fechamento por zíper",
+      "is_active": true,
+      "image_filename": "es-002.webp",
+      "prompt": "Use case: product-mockup. ONE individual photorealistic e-commerce product photo: one MEDIUM LILAC fabric pencil case with exactly TWO visible parallel zippered compartments, closed. Entire single unbranded product centered in three-quarter view, fills 78% of square frame, pure white seamless background, soft upper-left studio light, delicate contact shadow. Consistent professional commercial packshot. No extra items, no text, no logo, no brand, no watermark, no copyrighted characters, no collage. Faithfully show the specified color, type, compartments and wheel count.",
+      "brand": "GoPack"
+    },
+    {
+      "sku": "ES-003",
+      "name": "Mochila Infantil Aventura",
+      "product_type": "Mochila infantil",
+      "colors": [
+        "Azul"
+      ],
+      "size": "Pequena",
+      "capacity": "12 L",
+      "price": "119.90",
+      "stock": 12,
+      "description": "Mochila infantil azul com estampa própria de natureza, bolso frontal e alças ajustáveis.",
+      "characteristics": "Alças ajustáveis; bolso frontal; estampa de natureza",
+      "is_active": true,
+      "image_filename": "es-003.webp",
+      "prompt": "Use case: product-mockup. ONE individual photorealistic e-commerce product photo: one SMALL BLUE 12-liter child backpack, adjustable shoulder straps, front zip pocket, subtle original tiny mountain and leaf pattern on blue fabric. Entire single unbranded product centered in three-quarter view, fills 78% of square frame, pure white seamless background, soft upper-left studio light, delicate contact shadow. Consistent professional commercial packshot. No extra items, no text, no logo, no brand, no watermark, no copyrighted characters, no collage. Faithfully show the specified color, type, compartments and wheel count.",
+      "brand": "Urban Way"
+    },
+    {
+      "sku": "ES-004",
+      "name": "Mochila Infantil Jardim",
+      "product_type": "Mochila infantil",
+      "colors": [
+        "Rosa"
+      ],
+      "size": "Pequena",
+      "capacity": "12 L",
+      "price": "119.90",
+      "stock": 12,
+      "description": "Mochila infantil rosa com estampa própria de flores, bolso frontal e alças ajustáveis.",
+      "characteristics": "Alças ajustáveis; bolso frontal; estampa floral",
+      "is_active": true,
+      "image_filename": "es-004.webp",
+      "prompt": "Use case: product-mockup. ONE individual photorealistic e-commerce product photo: one SMALL PINK 12-liter child backpack, adjustable shoulder straps, front zip pocket, tasteful original small daisy flower pattern. Entire single unbranded product centered in three-quarter view, fills 78% of square frame, pure white seamless background, soft upper-left studio light, delicate contact shadow. Consistent professional commercial packshot. No extra items, no text, no logo, no brand, no watermark, no copyrighted characters, no collage. Faithfully show the specified color, type, compartments and wheel count.",
+      "brand": "GoPack"
+    },
+    {
+      "sku": "ES-005",
+      "name": "Mochila Infantil Espaço",
+      "product_type": "Mochila infantil",
+      "colors": [
+        "Azul-marinho"
+      ],
+      "size": "Média",
+      "capacity": "16 L",
+      "price": "149.90",
+      "stock": 10,
+      "description": "Mochila infantil azul-marinho com estampa própria de espaço, bolso frontal e alças ajustáveis.",
+      "characteristics": "Alças ajustáveis; bolso frontal; estampa espacial",
+      "is_active": true,
+      "image_filename": "es-005.webp",
+      "prompt": "Use case: product-mockup. ONE individual photorealistic e-commerce product photo: one MEDIUM NAVY BLUE 16-liter child backpack, adjustable shoulder straps, front zip pocket, tasteful original planet star and small rocket pattern. Entire single unbranded product centered in three-quarter view, fills 78% of square frame, pure white seamless background, soft upper-left studio light, delicate contact shadow. Consistent professional commercial packshot. No extra items, no text, no logo, no brand, no watermark, no copyrighted characters, no collage. Faithfully show the specified color, type, compartments and wheel count.",
+      "brand": "GoPack"
+    },
+    {
+      "sku": "ES-006",
+      "name": "Mala Escolar de Rodinha Aventura",
+      "product_type": "Mala escolar",
+      "colors": [
+        "Verde"
+      ],
+      "size": "Média",
+      "capacity": "20 L",
+      "price": "219.90",
+      "stock": 8,
+      "description": "Mala escolar verde em tecido com duas rodas e alça telescópica.",
+      "characteristics": "Corpo em tecido; duas rodas; alça telescópica",
+      "is_active": true,
+      "image_filename": "es-006.webp",
+      "prompt": "Use case: product-mockup. ONE individual photorealistic e-commerce product photo: one MEDIUM GREEN 20-liter school trolley bag with SOFT FABRIC body, exactly TWO wheels, extended telescopic handle, no hard shell. Entire single unbranded product centered in three-quarter view, fills 78% of square frame, pure white seamless background, soft upper-left studio light, delicate contact shadow. Consistent professional commercial packshot. No extra items, no text, no logo, no brand, no watermark, no copyrighted characters, no collage. Faithfully show the specified color, type, compartments and wheel count.",
+      "brand": "GoPack"
+    },
+    {
+      "sku": "ES-007",
+      "name": "Mala Escolar de Rodinha Jardim",
+      "product_type": "Mala escolar",
+      "colors": [
+        "Lilás"
+      ],
+      "size": "Média",
+      "capacity": "20 L",
+      "price": "229.90",
+      "stock": 8,
+      "description": "Mala escolar lilás em tecido com duas rodas e alça telescópica.",
+      "characteristics": "Corpo em tecido; duas rodas; alça telescópica",
+      "is_active": true,
+      "image_filename": "es-007.webp",
+      "prompt": "Use case: product-mockup. ONE individual photorealistic e-commerce product photo: one MEDIUM LILAC 20-liter school trolley bag with SOFT FABRIC body, exactly TWO wheels, extended telescopic handle, no hard shell. Entire single unbranded product centered in three-quarter view, fills 78% of square frame, pure white seamless background, soft upper-left studio light, delicate contact shadow. Consistent professional commercial packshot. No extra items, no text, no logo, no brand, no watermark, no copyrighted characters, no collage. Faithfully show the specified color, type, compartments and wheel count.",
+      "brand": "GoPack"
+    },
+    {
+      "sku": "ES-008",
+      "name": "Lancheira Escolar Aventura",
+      "product_type": "Lancheira",
+      "colors": [
+        "Azul"
+      ],
+      "size": "Pequena",
+      "capacity": "4 L",
+      "price": "69.90",
+      "stock": 15,
+      "description": "Lancheira escolar azul com alça de transporte, zíper e revestimento interno de fácil limpeza.",
+      "characteristics": "Alça de transporte; fechamento por zíper; revestimento interno de fácil limpeza",
+      "is_active": true,
+      "image_filename": "es-008.webp",
+      "prompt": "Use case: product-mockup. ONE individual photorealistic e-commerce product photo: one SMALL BLUE 4-liter school lunch bag with top carry handle, zipper closure, soft rectangular fabric body, empty, no food or bottles. Entire single unbranded product centered in three-quarter view, fills 78% of square frame, pure white seamless background, soft upper-left studio light, delicate contact shadow. Consistent professional commercial packshot. No extra items, no text, no logo, no brand, no watermark, no copyrighted characters, no collage. Faithfully show the specified color, type, compartments and wheel count.",
+      "brand": "Urban Way"
+    },
+    {
+      "sku": "ES-009",
+      "name": "Lancheira Escolar Jardim",
+      "product_type": "Lancheira",
+      "colors": [
+        "Rosa"
+      ],
+      "size": "Pequena",
+      "capacity": "4 L",
+      "price": "69.90",
+      "stock": 15,
+      "description": "Lancheira escolar rosa com alça de transporte, zíper e revestimento interno de fácil limpeza.",
+      "characteristics": "Alça de transporte; fechamento por zíper; revestimento interno de fácil limpeza",
+      "is_active": true,
+      "image_filename": "es-009.webp",
+      "prompt": "Use case: product-mockup. ONE individual photorealistic e-commerce product photo: one SMALL PINK 4-liter school lunch bag with top carry handle, zipper closure, soft rectangular fabric body, empty, no food or bottles. Entire single unbranded product centered in three-quarter view, fills 78% of square frame, pure white seamless background, soft upper-left studio light, delicate contact shadow. Consistent professional commercial packshot. No extra items, no text, no logo, no brand, no watermark, no copyrighted characters, no collage. Faithfully show the specified color, type, compartments and wheel count.",
+      "brand": "GoPack"
+    }
+  ]
+}

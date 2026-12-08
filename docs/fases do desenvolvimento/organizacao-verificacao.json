@@ -1,0 +1,46 @@
+{
+  "phase3_moved_documents": 16,
+  "converted_pdf_pages": {
+    "01": {
+      "pages": 4,
+      "missing_tokens": {},
+      "source_arrows": 5,
+      "markdown_arrows": 5
+    },
+    "02": {
+      "pages": 6,
+      "missing_tokens": {},
+      "source_arrows": 14,
+      "markdown_arrows": 14
+    }
+  },
+  "original_pdf_sha256": {
+    "01": "d25be8de4ddc4eb25a60a07c7b749899899b103a4a3332c5b1a6b3eb1fb43c7f",
+    "02": "90706542292e85f8b83a00d960a8e47faff2c06ed5605cbe3643800cde7dffa9"
+  },
+  "rebased_existing_links": 13,
+  "changed_documents": [
+    "README.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_Decisoes_Tecnicas.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_Importacao_Catalogo.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_Modelos_e_Migracoes.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_API_Catalogo.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_API_Autenticacao_e_Contas.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_API_Carrinho.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_API_Checkout_e_Pedidos.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_Planejamento_Checkout.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_API_Administracao.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_Fundacao_Frontend.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_Frontend_Loja_e_Catalogo.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_Frontend_Produto_e_Carrinho.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_Frontend_Autenticacao_e_Conta.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_Frontend_Checkout_e_Pedidos.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_Frontend_Administracao.md",
+    "docs/fases do desenvolvimento/fase-03/Fase_03_Estabilizacao_Diagnostico_e_Planejamento.md",
+    "docs/marcas.html",
+    "docs/README.md"
+  ],
+  "local_document_links_checked": 67,
+  "unresolved_local_document_links": 0,
+  "phase02_inventory_rows": 36
+}

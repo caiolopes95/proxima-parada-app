@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Próxima Parada — Pagamento simulado</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:1080px;margin:40px auto;padding:0 24px;color:#0c2945}h1,h2{line-height:1.25}img{max-width:100%;border:1px solid #dce6ef;border-radius:14px}code{background:#eef4fa;padding:2px 5px}a{color:#0758db}li{margin:6px 0}</style>
+<h1>Fase 4 — Aprimoramento da etapa de pagamento</h1>
+<p>Implementação frontend concluída em 01/12/2026, aguardando homologação manual. Pagamentos exclusivamente simulados, sem integração financeira.</p>
+<h2>Comportamento implementado</h2>
+<p>Cards com ícones e destaque da forma selecionada. PIX e boleto mostram símbolos ilustrativos, sem códigos válidos. Cartão apresenta campos fictícios, preenchimento demonstrativo, prévia visual sem CVV e opções de 1x a 12x sem juros. As etapas Endereço, Pagamento e Revisão foram preservadas.</p>
+<ul>
+<li>Número: obrigatório, somente 16 dígitos, máscara em quatro grupos e limite de entrada.</li>
+<li>Titular: obrigatório, 3–80 caracteres, letras e acentos, espaços, hífens e apóstrofos; não aceita somente espaços.</li>
+<li>Validade: quatro dígitos, máscara MM/AA, mês 01–12; não verifica vencimento.</li>
+<li>CVV: obrigatório, três dígitos numéricos, campo oculto; nunca aparece na prévia.</li>
+<li>Erros específicos abaixo dos campos, destaque e foco no primeiro erro. Corrigir um campo preserva os demais. PIX e boleto não validam cartão.</li>
+</ul>
+<h2>Valores oficiais e privacidade</h2>
+<p>O total usado no parcelamento vem de <code>POST /api/v1/checkout/preview</code>, com cancelamento e controle de consultas pelo hook existente. A revisão consulta novamente a prévia pelo fluxo já implementado. Cálculos usam centavos inteiros com BigInt: diferenças de centavos são distribuídas entre parcelas, mantendo exatamente o total, sem juros ou parcela mínima.</p>
+<p>Dados fictícios ficam somente no estado local do componente. São descartados ao trocar a forma, voltar ao endereço, sair da página ou avançar à revisão; portanto, já não existem ao confirmar. Não são repassados ao controlador, payloads, logs ou armazenamento. Não há Luhn, consulta de bandeira, gateway ou cobrança. O contrato de criação do pedido permanece com items, address_id e payment_method.</p>
+<p><strong>Limitação deliberada:</strong> somente a quantidade de parcelas fica em memória na revisão. Não é enviada ou persistida e não aparece no histórico ou na confirmação. Persistência futura exige proposta e aprovação de alteração do backend. Recarregar a página descarta essa seleção.</p>
+<h2>Verificações pontuais</h2>
+<p>Dois testes automatizados selecionados em checkout.test.js: ambos aprovados, cobrindo máscaras, validações (inclusive data passada e ausência de Luhn) e distribuição exata dos centavos de 1 a 12 parcelas.</p>
+<p>Chrome real, React/Vite, FastAPI e PostgreSQL reais: 21 verificações aprovadas, sem interceptação ou mocks de respostas. Validada alternância, campos vazios e inválidos, limites, máscaras, correção sem perda dos demais valores, descarte dos dados, opções de parcelas, revisão, conclusão de um pedido e responsividade em 390px. Inspeção das requisições e dos armazenamentos confirmou ausência dos dados fictícios.</p>
+<p>A compra utilizou produto e usuário de fixture, com transação externa revertida ao encerrar. O verificador confirmou preservação do snapshot de domínio, produtos e estoques oficiais. Nenhum usuário ou pedido de teste permanente foi criado. As capturas não mostram dados preenchidos do cartão nem credenciais.</p>
+<p><a href="evidencias/pagamento-simulado/verificacao-real.json">Resultado estruturado da verificação real e do rollback</a>. Regressão completa e cobertura não executadas, conforme solicitado. Build de produção não executado nesta verificação simplificada; a renderização foi verificada pelo Vite no Chrome.</p>
+<h2>Arquivos</h2>
+<ul>
+<li>Criados: frontend/src/checkout/paymentDemo.js; frontend/src/components/PaymentStep.jsx; frontend/src/styles/payment-demo.css; este relatório e docs/evidencias/pagamento-simulado/.</li>
+<li>Modificados: frontend/src/pages/CheckoutPage.jsx; frontend/src/components/Icon.jsx; frontend/src/main.jsx; frontend/tests/checkout.test.js; frontend/scripts/checkCheckoutBrowser.mjs; README.md.</li>
+</ul>
+<p>O roteiro Chrome existente foi adaptado para preencher os novos campos obrigatórios quando voltar a ser executado. Nenhum teste existente foi excluído. Sem dependências novas, alterações de backend, contratos, banco, produtos, estoque, cartStore ou mecanismos de idempotência.</p>
+<h2>Evidências visuais</h2>
+<p><a href="evidencias/pagamento-simulado/pix.png">PIX</a> · <a href="evidencias/pagamento-simulado/boleto.png">Boleto</a> · <a href="evidencias/pagamento-simulado/campos-obrigatorios.png">Erros dos campos vazios</a> · <a href="evidencias/pagamento-simulado/revisao-parcelas.png">Revisão com parcelas</a> · <a href="evidencias/pagamento-simulado/confirmacao.png">Confirmação do pedido de fixture</a></p>
+<h3>Cartão — desktop</h3><img src="evidencias/pagamento-simulado/cartao-vazio.png" alt="Pagamento no desktop: opções, prévia do cartão vazio, campos fictícios e parcelamento">
+<h3>Cartão — mobile</h3><a href="evidencias/pagamento-simulado/cartao-mobile.png">Abrir captura mobile completa</a>
+</html>

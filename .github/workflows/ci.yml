@@ -1,0 +1,97 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    name: Backend · API e PostgreSQL
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version-file: backend/.python-version
+
+      - name: Instalar dependências Python
+        run: |
+          python -m pip install -r backend/requirements-dev.txt
+          python -m pip check
+
+      - name: Instalar PostgreSQL 17
+        run: |
+          sudo install -d /usr/share/postgresql-common/pgdg
+          sudo curl --fail --silent --show-error --location \
+            https://www.postgresql.org/media/keys/ACCC4CF8.asc \
+            --output /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc
+          echo 'deb [signed-by=/usr/share/postgresql-common/pgdg/apt.postgresql.org.asc] https://apt.postgresql.org/pub/repos/apt noble-pgdg main' \
+            | sudo tee /etc/apt/sources.list.d/proxima-parada-pgdg.list >/dev/null
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends postgresql-17
+
+      - name: Executar testes de API
+        id: tests
+        env:
+          PYTEST_ADDOPTS: --junitxml=tests/evidence/ci-backend-junit.xml
+        run: python -B tests/support/run_isolated.py --pg-bin /usr/lib/postgresql/17/bin
+
+      - name: Registrar resultados do backend
+        if: ${{ !cancelled() && (steps.tests.outcome == 'success' || steps.tests.outcome == 'failure') }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: backend-test-results
+          path: tests/evidence/ci-backend-junit.xml
+          retention-days: 7
+
+  frontend:
+    name: Frontend · Testes e build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26.13.1'
+
+      - name: Instalar dependências npm
+        id: dependencies
+        run: npm ci
+
+      - name: Executar testes do frontend
+        id: tests
+        run: |
+          mkdir -p ../tests/evidence
+          npm run test:coverage
+
+      - name: Validar build do Vite
+        if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
+        env:
+          VITE_API_ORIGIN: https://api.example.invalid
+        run: npm run build
+
+      - name: Registrar resultados do frontend
+        if: ${{ !cancelled() && (steps.tests.outcome == 'success' || steps.tests.outcome == 'failure') }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: frontend-test-results
+          path: |
+            tests/evidence/frontend-foundation-junit.xml
+            tests/evidence/frontend-foundation-coverage.info
+          retention-days: 7

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Próxima Parada — Experiência demonstrativa PIX e boleto</title>
+<style>body{font:16px/1.65 system-ui,sans-serif;color:#0b2b48;max-width:1100px;margin:40px auto;padding:0 24px;background:#f5f9fd}h1,h2{line-height:1.3}a{color:#0758df}img{max-width:100%;border:1px solid #dbe7f2;border-radius:14px}li{margin:6px 0}code{overflow-wrap:anywhere;background:#eaf2fa;padding:2px 5px}</style>
+<h1>Fase 4 — Experiência de pagamento via PIX e boleto</h1>
+<p>01/12/2026 · Implementação concluída, aguardando homologação manual. Entrega restrita à experiência demonstrativa de pagamento.</p>
+<h2>Alterações realizadas</h2>
+<p>A seleção de PIX e boleto agora consulta o total oficial com o serviço existente de prévia, usando cancelamento e controle da última consulta do hook já estabelecido. A revisão continua pelo controlador atual e consulta novamente os valores oficiais. O cartão mantém os campos, as validações, as parcelas e o descarte de dados já implementados.</p>
+<p>Somente a rota de confirmação de pedidos PIX e BOLETO monta o novo componente demonstrativo. Ele recebe o pedido já criado e concluído pela API. Não tem acesso ao serviço de criação de pedidos e não envia mutações. Os detalhes e a listagem do histórico continuam exibindo o status oficial <strong>Concluído</strong>.</p>
+<ul>
+<li>PIX: número e total do pedido, QR ilustrativo sem payload escaneável, código fictício identificado como demonstração, cópia com feedback, cronômetro visual de 30 minutos e botão de aprovação simulada.</li>
+<li>Boleto: número e total do pedido, emissão, vencimento demonstrativo, barras ilustrativas, linha fictícia alfanumérica inválida para pagamentos, cópia, download PDF e compensação simulada.</li>
+<li>Ambos: confirmação visual verde, identificação explícita de demonstração e links para detalhes do pedido, Meus pedidos e catálogo.</li>
+</ul>
+<h2>PDF gerado no frontend</h2>
+<p>Documento vetorial de uma página, sem bibliotecas novas ou endpoints adicionais. Usa a geometria e as cores da bússola atual de Brand.jsx, identificação Próxima Parada, número do pedido, total oficial, datas, beneficiário fictício, barras decorativas, linha fictícia e marca d’água <strong>SIMULAÇÃO — SEM VALIDADE BANCÁRIA</strong>.</p>
+<p>A função recebe apenas ID, total e data; comprador, CPF, e-mail e endereço não são incluídos. Usa fontes PDF padrão com codificação de acentos e gera um Blob local com nome boleto-demonstrativo-pedido-{id}.pdf. O URL temporário é revogado; não existe armazenamento ou emissão no servidor.</p>
+<p><a href="evidencias/pix-boleto/boleto-demonstrativo-pedido-379.pdf">Abrir o PDF de evidência</a> · <a href="evidencias/pix-boleto/boleto-pdf-aberto.png">Captura do documento aberto no Chrome</a>. O pedido #379 pertenceu exclusivamente à fixture revertida após a verificação; não é um pedido permanente do banco oficial.</p>
+<h2>Datas e caráter demonstrativo</h2>
+<p>A emissão usa a data de criação do pedido em America/Sao_Paulo. O vencimento soma três dias de segunda a sexta, excluindo sábados e domingos. <strong>Não utiliza calendário de feriados</strong>, como informado na tela e no PDF. Não constitui vencimento bancário ou regra comercial nova.</p>
+<p>O cronômetro e o resultado das simulações existem apenas na memória do componente. Reabrir ou recarregar a confirmação reinicia a experiência visual. Encerrar o cronômetro não cancela, reserva, estorna ou altera pedidos, pagamentos ou estoque; o botão de simulação permanece disponível. Não há novo status persistido.</p>
+<h2>Verificações pontuais</h2>
+<p><strong>10 checagens dos módulos e 28 verificações no Chrome aprovadas.</strong> Sem suíte completa de regressão ou cobertura; nenhum teste existente foi excluído ou desabilitado.</p>
+<ul>
+<li>Módulos: datas em São Paulo, fim de semana e virada de ano, contagem e limite zero, códigos fictícios, estrutura PDF e índices em bytes, textos obrigatórios e exclusão dos dados do comprador.</li>
+<li>Chrome real com React/Vite, FastAPI e PostgreSQL reais, sem respostas interceptadas ou simuladas. Cadastro e produto de fixture pertencem à transação externa com rollback.</li>
+<li>Selecionar PIX e boleto, exibir R$ 19,90 oficiais da fixture, concluir um pedido de cada modalidade, copiar os códigos e conferir o conteúdo da área de transferência e o feedback visual.</li>
+<li>Contagem decrescente observada em tempo real. Expiração verificada com avanço controlado de Date.now somente na aba de teste, restaurado em seguida; nenhuma mutação de API ou estoque ocorreu.</li>
+<li>PDF efetivamente baixado, aberto no visualizador nativo do Chrome e conferido visualmente, com logo, valor, datas, marca d’água e ausência de informações pessoais do comprador.</li>
+<li>Aprovação PIX e compensação do boleto mostraram as mensagens de sucesso previstas, sem novas requisições de mutação.</li>
+<li>Exatamente dois POST /orders: um para cada compra de fixture. Estoque da fixture: 30 → 29 → 28 pelos pedidos originais, permanecendo em 28 após as simulações. Nenhum estoque oficial foi consumido.</li>
+<li>Detalhes e histórico preservaram Concluído e exatamente dois pedidos de teste. Mobile de 390px sem overflow horizontal.</li>
+<li>Cartão: quatro campos obrigatórios, CVV oculto, preenchimento fictício, três parcelas na revisão e descarte dos campos preservados. Essa checagem não confirmou uma terceira compra.</li>
+<li>Sem exceções JavaScript. Ao encerrar, rollback confirmado e snapshot de domínio, produtos, estoques e planilha preservados.</li>
+</ul>
+<p><a href="evidencias/pix-boleto/verificacoes-modulos.json">Resultados dos módulos</a> · <a href="evidencias/pix-boleto/verificacao-real.json">Resultados no Chrome e preservação dos dados</a>.</p>
+<h2>Arquivos criados e modificados</h2>
+<ul>
+<li>Criados: frontend/src/checkout/paymentExperience.js; frontend/src/checkout/boletoPdf.js; frontend/src/components/ConfirmedPaymentDemo.jsx; docs/pix-boleto-demonstrativo.html; evidências em docs/evidencias/pix-boleto/.</li>
+<li>Modificados: frontend/src/components/PaymentStep.jsx; frontend/src/pages/OrdersPage.jsx (somente integração na confirmação); frontend/src/styles/payment-demo.css; README.md.</li>
+</ul>
+<p><strong>Backend, contratos, banco e migrações não foram alterados.</strong> Dados de fixture foram revertidos e dados oficiais preservados. Sem novas dependências, credenciais em evidências ou mudanças em autenticação, carrinho, favoritos, criação de pedidos, idempotência ou pagamento por cartão.</p>
+<h2>Evidências visuais</h2>
+<p><a href="evidencias/pix-boleto/pix-selecao.png">Seleção PIX</a> · <a href="evidencias/pix-boleto/pix-confirmado.png">PIX após confirmação</a> · <a href="evidencias/pix-boleto/pix-contagem-encerrada.png">Cronômetro encerrado</a> · <a href="evidencias/pix-boleto/pix-aprovado.png">Aprovação simulada</a> · <a href="evidencias/pix-boleto/pix-mobile.png">PIX mobile</a></p>
+<p><a href="evidencias/pix-boleto/boleto-selecao.png">Seleção boleto</a> · <a href="evidencias/pix-boleto/boleto-confirmado.png">Boleto após confirmação</a> · <a href="evidencias/pix-boleto/boleto-compensado.png">Compensação simulada</a> · <a href="evidencias/pix-boleto/boleto-mobile.png">Boleto mobile</a> · <a href="evidencias/pix-boleto/cartao-preservado.png">Cartão preservado</a></p>
+<h3>PIX</h3><img src="evidencias/pix-boleto/pix-confirmado.png" alt="Confirmação PIX com total oficial, QR ilustrativo, código fictício e contador visual">
+<h3>Boleto</h3><img src="evidencias/pix-boleto/boleto-confirmado.png" alt="Confirmação de boleto demonstrativo com datas, linha fictícia, cópia, PDF e simulação">
+<h3>PDF aberto no Chrome</h3><img src="evidencias/pix-boleto/boleto-pdf-aberto.png" alt="PDF de uma página com bússola da Próxima Parada e marca d’água sem validade bancária">
+<h2>Pendências</h2><p>Homologação manual e regressão completa ao final da Fase 4. Calendário demonstrativo sem feriados e resultados visuais sem persistência, conforme descrito acima. Entrega B não iniciada.</p>
+</html>

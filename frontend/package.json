@@ -1,0 +1,38 @@
+{
+  "name": "proxima-parada-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js",
+    "test:coverage": "node --test --experimental-test-coverage --test-coverage-include=src/**/*.js --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=../tests/evidence/frontend-foundation-junit.xml --test-reporter=lcov --test-reporter-destination=../tests/evidence/frontend-foundation-coverage.info tests/*.test.js",
+    "test:catalog:coverage": "node --test --experimental-test-coverage --test-coverage-include=src/**/*.js --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=../tests/evidence/store-catalog-frontend-junit.xml --test-reporter=lcov --test-reporter-destination=../tests/evidence/store-catalog-frontend-coverage.info tests/*.test.js",
+    "check:catalog:browser": "node scripts/checkCatalogBrowser.mjs",
+    "test:product-cart:coverage": "node --test --experimental-test-coverage --test-coverage-include=src/**/*.js --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=../tests/evidence/product-cart-frontend-junit.xml --test-reporter=lcov --test-reporter-destination=../tests/evidence/product-cart-frontend-coverage.info tests/*.test.js",
+    "check:product-cart:browser": "node scripts/checkProductCartBrowser.mjs",
+    "test:account:coverage": "node --test --experimental-test-coverage --test-coverage-include=src/**/*.js --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=../tests/evidence/account-frontend-junit.xml --test-reporter=lcov --test-reporter-destination=../tests/evidence/account-frontend-coverage.info tests/*.test.js",
+    "check:account:browser": "node scripts/checkAccountBrowser.mjs",
+    "test:checkout:coverage": "node --test --experimental-test-coverage --test-coverage-include=src/checkout/*.js --test-coverage-include=src/services/orders.js --test-coverage-include=src/cart/cartStore.js --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=../tests/evidence/checkout-frontend-junit.xml --test-reporter=lcov --test-reporter-destination=../tests/evidence/checkout-frontend-coverage.info tests/*.test.js",
+    "check:checkout:browser": "node scripts/checkCheckoutBrowser.mjs",
+    "check:admin:browser": "node scripts/checkAdminBrowser.mjs",
+    "test:admin:coverage": "node --test --experimental-test-coverage --test-coverage-include=src/admin/*.js --test-coverage-include=src/services/admin.js --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=../tests/evidence/admin-ui-frontend-junit.xml --test-reporter=lcov --test-reporter-destination=../tests/evidence/admin-ui-frontend-coverage.info tests/*.test.js",
+    "check:stabilization:browser": "node scripts/checkStabilizationBrowser.mjs",
+    "test:stabilization:coverage": "node --test --experimental-test-coverage --test-coverage-include=src/checkout/*.js --test-coverage-include=src/services/catalog.js --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=../tests/evidence/stabilization-fixes-frontend-junit.xml --test-reporter=lcov --test-reporter-destination=../tests/evidence/stabilization-fixes-frontend-coverage.info tests/*.test.js"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "tailwindcss": "^4.0.0",
+    "vite": "^7.0.0"
+  }
+}

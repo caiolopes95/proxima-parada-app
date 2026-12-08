@@ -1,0 +1,1647 @@
+{
+  "delivery": "4.1",
+  "date": "2026-12-01",
+  "verdict": "APROVADA COM RESSALVAS",
+  "scope": "Preparation only; no remote repository or deployment",
+  "backup": {
+    "created_utc": "2026-12-01T21:24:29.096956+00:00",
+    "files": 582,
+    "artifacts": [
+      {
+        "path": ".local-backups\\entrega-4-1-20261201T212422Z\\projeto-antes.zip",
+        "bytes": 41408728,
+        "sha256": "d45767e8b0036843b4d2b77f2b9e2cbeaf5fc6da50ebcb0a14d8f4edeaa7f716"
+      },
+      {
+        "path": ".local-backups\\entrega-4-1-20261201T212422Z\\postgresql-completo.dump",
+        "bytes": 48446,
+        "sha256": "7e8188f51eeab46cff078261f2e9d03374c2b3737eaa1d655a04e180476aaa73"
+      },
+      {
+        "path": ".local-backups\\entrega-4-1-20261201T212422Z\\database-runtime.pgpass.private",
+        "bytes": 71,
+        "integrity_record": "Private manifest only"
+      }
+    ],
+    "zip_crc_valid": true,
+    "pg_restore_list_valid": true
+  },
+  "restore": {
+    "restored_on_isolated_port": 55441,
+    "source_equals_restore": true,
+    "snapshot_sha256": "f15e2c0d2cf8ee9bd4284e307dbf2ad7468e8840765589d0a31892bac87f8366",
+    "entity_counts": {
+      "alembic_version": 1,
+      "auth_sessions": 5,
+      "categories": 6,
+      "favorites": 0,
+      "order_items": 4,
+      "orders": 2,
+      "product_colors": 85,
+      "products": 45,
+      "refresh_tokens": 44,
+      "user_addresses": 3,
+      "users": 3
+    },
+    "main_database_modified": false
+  },
+  "runtime_credentials_backed_up_privately": true,
+  "audit": {
+    "structure": {
+      "tables": 10,
+      "primary_keys": 10,
+      "foreign_keys": 11,
+      "unique_constraints": 8,
+      "check_constraints": 21,
+      "indexes": 12,
+      "revision": "06_favorites"
+    },
+    "entities": {
+      "categories": 6,
+      "users": 3,
+      "user_addresses": 3,
+      "products": 45,
+      "product_colors": 85,
+      "auth_sessions": 5,
+      "refresh_tokens": 44,
+      "orders": 2,
+      "order_items": 4,
+      "favorites": 0
+    },
+    "brands": 8,
+    "active_products": 45,
+    "sold_out_products": 5,
+    "versions": [
+      [
+        "Mako",
+        "1.4.3"
+      ],
+      [
+        "MarkupSafe",
+        "3.0.4"
+      ],
+      [
+        "PyJWT",
+        "2.15.1"
+      ],
+      [
+        "PyYAML",
+        "6.0.3"
+      ],
+      [
+        "Pygments",
+        "2.21.0"
+      ],
+      [
+        "SQLAlchemy",
+        "2.1.8"
+      ],
+      [
+        "alembic",
+        "1.20.1"
+      ],
+      [
+        "annotated-doc",
+        "0.0.6"
+      ],
+      [
+        "annotated-types",
+        "0.8.0"
+      ],
+      [
+        "anyio",
+        "4.16.0"
+      ],
+      [
+        "argon2-cffi",
+        "25.1.0"
+      ],
+      [
+        "argon2-cffi-bindings",
+        "26.2.0"
+      ],
+      [
+        "certifi",
+        "2026.10.23"
+      ],
+      [
+        "cffi",
+        "2.1.1"
+      ],
+      [
+        "click",
+        "8.5.1"
+      ],
+      [
+        "colorama",
+        "0.4.6"
+      ],
+      [
+        "coverage",
+        "7.17.3"
+      ],
+      [
+        "dnspython",
+        "2.9.2"
+      ],
+      [
+        "email-validator",
+        "2.3.0"
+      ],
+      [
+        "et_xmlfile",
+        "2.0.0"
+      ],
+      [
+        "fastapi",
+        "0.162.5"
+      ],
+      [
+        "h11",
+        "0.16.0"
+      ],
+      [
+        "httpcore",
+        "1.0.9"
+      ],
+      [
+        "httptools",
+        "0.9.0"
+      ],
+      [
+        "httpx",
+        "0.28.1"
+      ],
+      [
+        "idna",
+        "3.20"
+      ],
+      [
+        "iniconfig",
+        "2.3.1"
+      ],
+      [
+        "openpyxl",
+        "3.1.5"
+      ],
+      [
+        "opentelemetry-api",
+        "1.45.2"
+      ],
+      [
+        "packaging",
+        "26.3"
+      ],
+      [
+        "pip",
+        "24.2"
+      ],
+      [
+        "pluggy",
+        "1.7.0"
+      ],
+      [
+        "psycopg",
+        "3.3.9"
+      ],
+      [
+        "psycopg-binary",
+        "3.3.9"
+      ],
+      [
+        "pycparser",
+        "3.12"
+      ],
+      [
+        "pydantic",
+        "2.14.3"
+      ],
+      [
+        "pydantic_core",
+        "2.50.4"
+      ],
+      [
+        "pytest",
+        "9.2.0"
+      ],
+      [
+        "pytest-cov",
+        "7.1.0"
+      ],
+      [
+        "python-dotenv",
+        "1.2.4"
+      ],
+      [
+        "starlette",
+        "1.10.0"
+      ],
+      [
+        "typing-inspection",
+        "0.4.5"
+      ],
+      [
+        "typing_extensions",
+        "4.16.0"
+      ],
+      [
+        "tzdata",
+        "2026.6"
+      ],
+      [
+        "uvicorn",
+        "0.54.0"
+      ],
+      [
+        "watchfiles",
+        "1.3.0"
+      ],
+      [
+        "websockets",
+        "17.4"
+      ]
+    ],
+    "known_local_secret_matches_in_publishable_source": [],
+    "data_preservation": {
+      "domain_sha256": "f15e2c0d2cf8ee9bd4284e307dbf2ad7468e8840765589d0a31892bac87f8366",
+      "equals_backup": true
+    },
+    "largest_publishable_files": [
+      {
+        "path": "docs/protótipo/Mockup da Loja de Viagens Próxima Parada.png",
+        "bytes": 1819123
+      },
+      {
+        "path": "tests/.tmp/product-cart-browser-ye1FuD/CrashpadMetrics-active.pma",
+        "bytes": 1048576
+      },
+      {
+        "path": "tests/.tmp/product-cart-browser-ye1FuD/Default/Cache/Cache_Data/index",
+        "bytes": 524656
+      },
+      {
+        "path": "docs/mostruario/telas/inicio.png",
+        "bytes": 504720
+      },
+      {
+        "path": "docs/mostruario/telas/catalogo.png",
+        "bytes": 445265
+      },
+      {
+        "path": "docs/mostruario/telas/produto.png",
+        "bytes": 288090
+      },
+      {
+        "path": "docs/mostruario/telas/cadastro.png",
+        "bytes": 280591
+      },
+      {
+        "path": "tests/.tmp/product-cart-browser-ye1FuD/GrShaderCache/data_1",
+        "bytes": 270336
+      },
+      {
+        "path": "tests/.tmp/product-cart-browser-ye1FuD/ShaderCache/data_1",
+        "bytes": 270336
+      },
+      {
+        "path": "tests/.tmp/product-cart-browser-ye1FuD/Default/DawnGraphiteCache/data_1",
+        "bytes": 270336
+      }
+    ],
+    "git_repository_present": false,
+    "changes": {
+      "created": [
+        ".vscode/settings.json",
+        "backend/.env.production.example",
+        "backend/.env.qa.example",
+        "backend/requirements-dev.lock.txt",
+        "backend/scripts/serve.py",
+        "docs/fases do desenvolvimento/fase-04/Fase_04_Preparacao_Publicacao.md",
+        "docs/fases do desenvolvimento/fase-04/README.md",
+        "docs/fases do desenvolvimento/fase-04/validacao-publicacao.json",
+        "frontend/.env.production.example",
+        "frontend/.env.qa.example",
+        "frontend/tests/paymentExperience.test.js",
+        "tests/api/reference_catalog.py",
+        "tests/api/test_environment.py"
+      ],
+      "modified": [
+        ".gitignore",
+        "README.md",
+        "backend/.env.example",
+        "backend/app/database.py",
+        "backend/app/main.py",
+        "backend/app/security.py",
+        "backend/scripts/verify_database.py",
+        "database/README.md",
+        "docs/README.md",
+        "docs/fases do desenvolvimento/README.md",
+        "frontend/.env.example",
+        "frontend/scripts/checkAdminBrowser.mjs",
+        "frontend/scripts/checkCheckoutBrowser.mjs",
+        "frontend/src/cart/cartStore.js",
+        "frontend/src/pages/AuthPage.jsx",
+        "frontend/src/services/config.js",
+        "frontend/src/services/http.js",
+        "frontend/tests/cartStore.test.js",
+        "frontend/tests/foundation.test.js",
+        "frontend/tests/reactAccount.test.js",
+        "frontend/tests/reactAdmin.test.js",
+        "frontend/tests/reactCheckout.test.js",
+        "frontend/tests/reactProductCart.test.js",
+        "frontend/vite.config.js",
+        "tests/README.md",
+        "tests/api/conftest.py",
+        "tests/api/test_accounts.py",
+        "tests/api/test_admin.py",
+        "tests/api/test_catalog.py"
+      ],
+      "removed": []
+    },
+    "python_advisories": {
+      "source": "https://api.osv.dev/v1/querybatch",
+      "checked": 47,
+      "complete": true,
+      "findings": [
+        {
+          "package": "pip",
+          "version": "24.2",
+          "ids": [
+            "GHSA-4xh5-x5gv-qwph",
+            "GHSA-58qw-9mgm-455v",
+            "GHSA-6vgw-5pg2-w6jp",
+            "GHSA-jp4c-xjxw-mgf9",
+            "GHSA-qwm4-qh6w-59xr",
+            "GHSA-wf93-45jw-7689",
+            "PYSEC-2026-1795",
+            "PYSEC-2026-1796",
+            "PYSEC-2026-196",
+            "PYSEC-2026-2875",
+            "PYSEC-2026-2876",
+            "PYSEC-2026-3721"
+          ]
+        }
+      ],
+      "details": [
+        {
+          "id": "GHSA-4xh5-x5gv-qwph",
+          "summary": "pip's fallback tar extraction doesn't check symbolic links point to extraction directory",
+          "severity": "MODERATE",
+          "aliases": [
+            "CVE-2025-8869",
+            "PYSEC-2026-1795"
+          ],
+          "source": "https://osv.dev/vulnerability/GHSA-4xh5-x5gv-qwph"
+        },
+        {
+          "id": "GHSA-58qw-9mgm-455v",
+          "summary": "pip has an interpretation conflict due to handling both concatenated tar and ZIP files as ZIP files",
+          "severity": "MODERATE",
+          "aliases": [
+            "CVE-2026-3219",
+            "PYSEC-2026-2875"
+          ],
+          "source": "https://osv.dev/vulnerability/GHSA-58qw-9mgm-455v"
+        },
+        {
+          "id": "GHSA-6vgw-5pg2-w6jp",
+          "summary": "pip Path Traversal vulnerability",
+          "severity": "LOW",
+          "aliases": [
+            "CVE-2026-1703",
+            "PYSEC-2026-1796"
+          ],
+          "source": "https://osv.dev/vulnerability/GHSA-6vgw-5pg2-w6jp"
+        },
+        {
+          "id": "GHSA-jp4c-xjxw-mgf9",
+          "summary": "pip Vulnerable to Inclusion of Functionality from Untrusted Control Sphere",
+          "severity": "MODERATE",
+          "aliases": [
+            "CVE-2026-6357",
+            "PYSEC-2026-2876"
+          ],
+          "source": "https://osv.dev/vulnerability/GHSA-jp4c-xjxw-mgf9"
+        },
+        {
+          "id": "GHSA-qwm4-qh6w-59xr",
+          "summary": "pip would incorrectly handle doubly-encoded package URLs from indexes",
+          "severity": "MODERATE",
+          "aliases": [
+            "CVE-2026-13346",
+            "PYSEC-2026-3721"
+          ],
+          "source": "https://osv.dev/vulnerability/GHSA-qwm4-qh6w-59xr"
+        },
+        {
+          "id": "GHSA-wf93-45jw-7689",
+          "summary": " pip: Path traversal in console_scripts/gui_scripts entry point names allows installing scripts outside of target directory",
+          "severity": "MODERATE",
+          "aliases": [
+            "CVE-2026-8643",
+            "PYSEC-2026-196"
+          ],
+          "source": "https://osv.dev/vulnerability/GHSA-wf93-45jw-7689"
+        }
+      ]
+    },
+    "npm_advisories": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    }
+  },
+  "roles": [
+    {
+      "rolname": "proxima_parada_app",
+      "rolsuper": false,
+      "rolcreatedb": false,
+      "rolcreaterole": false,
+      "rolreplication": false,
+      "rolbypassrls": false
+    },
+    {
+      "rolname": "proxima_parada_owner",
+      "rolsuper": false,
+      "rolcreatedb": false,
+      "rolcreaterole": false,
+      "rolreplication": false,
+      "rolbypassrls": false
+    }
+  ],
+  "frontend": {
+    "tests": 203,
+    "passed": 203,
+    "failed": 0,
+    "skipped": 0,
+    "cancelled": 0,
+    "coverage": {
+      "lines": 96.73,
+      "branches": 94.79,
+      "functions": 93.98,
+      "counts": {
+        "LF": 1743,
+        "LH": 1686,
+        "FNF": 349,
+        "FNH": 328,
+        "BRF": 1228,
+        "BRH": 1164
+      },
+      "modules": [
+        {
+          "module": "src/account/forms.js",
+          "FNF": 10,
+          "FNH": 10,
+          "BRF": 69,
+          "BRH": 62,
+          "LH": 70,
+          "LF": 70
+        },
+        {
+          "module": "src/account/navigation.js",
+          "FNF": 3,
+          "FNH": 3,
+          "BRF": 19,
+          "BRH": 18,
+          "LH": 10,
+          "LF": 10
+        },
+        {
+          "module": "src/admin/model.js",
+          "FNF": 10,
+          "FNH": 10,
+          "BRF": 61,
+          "BRH": 59,
+          "LH": 63,
+          "LF": 63
+        },
+        {
+          "module": "src/admin/mutation.js",
+          "FNF": 7,
+          "FNH": 7,
+          "BRF": 16,
+          "BRH": 15,
+          "LH": 17,
+          "LF": 17
+        },
+        {
+          "module": "src/cart/cartStore.js",
+          "FNF": 50,
+          "FNH": 50,
+          "BRF": 198,
+          "BRH": 195,
+          "LH": 279,
+          "LF": 279
+        },
+        {
+          "module": "src/cart/cartView.js",
+          "FNF": 16,
+          "FNH": 16,
+          "BRF": 53,
+          "BRH": 50,
+          "LH": 55,
+          "LF": 55
+        },
+        {
+          "module": "src/cart/metadata.js",
+          "FNF": 3,
+          "FNH": 3,
+          "BRF": 9,
+          "BRH": 9,
+          "LH": 11,
+          "LF": 11
+        },
+        {
+          "module": "src/cart/presentation.js",
+          "FNF": 12,
+          "FNH": 12,
+          "BRF": 37,
+          "BRH": 37,
+          "LH": 51,
+          "LF": 51
+        },
+        {
+          "module": "src/cart/reactCart.js",
+          "FNF": 8,
+          "FNH": 8,
+          "BRF": 12,
+          "BRH": 11,
+          "LH": 32,
+          "LF": 32
+        },
+        {
+          "module": "src/catalog/presentation.js",
+          "FNF": 3,
+          "FNH": 3,
+          "BRF": 13,
+          "BRH": 13,
+          "LH": 12,
+          "LF": 12
+        },
+        {
+          "module": "src/catalog/productColorImages.js",
+          "FNF": 0,
+          "FNH": 0,
+          "BRF": 1,
+          "BRH": 1,
+          "LH": 110,
+          "LF": 110
+        },
+        {
+          "module": "src/catalog/productImages.js",
+          "FNF": 2,
+          "FNH": 2,
+          "BRF": 16,
+          "BRH": 15,
+          "LH": 63,
+          "LF": 63
+        },
+        {
+          "module": "src/catalog/query.js",
+          "FNF": 17,
+          "FNH": 13,
+          "BRF": 62,
+          "BRH": 57,
+          "LH": 66,
+          "LF": 75
+        },
+        {
+          "module": "src/checkout/boletoPdf.js",
+          "FNF": 7,
+          "FNH": 6,
+          "BRF": 15,
+          "BRH": 14,
+          "LH": 54,
+          "LF": 59
+        },
+        {
+          "module": "src/checkout/controller.js",
+          "FNF": 32,
+          "FNH": 31,
+          "BRF": 118,
+          "BRH": 106,
+          "LH": 137,
+          "LF": 137
+        },
+        {
+          "module": "src/checkout/journal.js",
+          "FNF": 9,
+          "FNH": 9,
+          "BRF": 32,
+          "BRH": 28,
+          "LH": 26,
+          "LF": 26
+        },
+        {
+          "module": "src/checkout/model.js",
+          "FNF": 16,
+          "FNH": 16,
+          "BRF": 58,
+          "BRH": 56,
+          "LH": 65,
+          "LF": 66
+        },
+        {
+          "module": "src/checkout/paymentDemo.js",
+          "FNF": 7,
+          "FNH": 6,
+          "BRF": 21,
+          "BRH": 21,
+          "LH": 26,
+          "LF": 26
+        },
+        {
+          "module": "src/checkout/paymentExperience.js",
+          "FNF": 5,
+          "FNH": 5,
+          "BRF": 9,
+          "BRH": 9,
+          "LH": 21,
+          "LF": 21
+        },
+        {
+          "module": "src/routing/router.js",
+          "FNF": 9,
+          "FNH": 9,
+          "BRF": 28,
+          "BRH": 26,
+          "LH": 30,
+          "LF": 30
+        },
+        {
+          "module": "src/services/account.js",
+          "FNF": 7,
+          "FNH": 7,
+          "BRF": 16,
+          "BRH": 16,
+          "LH": 22,
+          "LF": 22
+        },
+        {
+          "module": "src/services/admin.js",
+          "FNF": 14,
+          "FNH": 14,
+          "BRF": 51,
+          "BRH": 51,
+          "LH": 48,
+          "LF": 48
+        },
+        {
+          "module": "src/services/catalog.js",
+          "FNF": 25,
+          "FNH": 25,
+          "BRF": 82,
+          "BRH": 81,
+          "LH": 95,
+          "LF": 95
+        },
+        {
+          "module": "src/services/config.js",
+          "FNF": 1,
+          "FNH": 1,
+          "BRF": 20,
+          "BRH": 16,
+          "LH": 16,
+          "LF": 16
+        },
+        {
+          "module": "src/services/favorites.js",
+          "FNF": 13,
+          "FNH": 3,
+          "BRF": 8,
+          "BRH": 4,
+          "LH": 27,
+          "LF": 64
+        },
+        {
+          "module": "src/services/http.js",
+          "FNF": 14,
+          "FNH": 12,
+          "BRF": 95,
+          "BRH": 90,
+          "LH": 106,
+          "LF": 106
+        },
+        {
+          "module": "src/services/orders.js",
+          "FNF": 5,
+          "FNH": 5,
+          "BRF": 13,
+          "BRH": 13,
+          "LH": 16,
+          "LF": 16
+        },
+        {
+          "module": "src/services/resource.js",
+          "FNF": 11,
+          "FNH": 11,
+          "BRF": 18,
+          "BRH": 18,
+          "LH": 30,
+          "LF": 30
+        },
+        {
+          "module": "src/services/runtime.js",
+          "FNF": 4,
+          "FNH": 2,
+          "BRF": 10,
+          "BRH": 8,
+          "LH": 30,
+          "LF": 35
+        },
+        {
+          "module": "src/services/session.js",
+          "FNF": 29,
+          "FNH": 29,
+          "BRF": 68,
+          "BRH": 65,
+          "LH": 98,
+          "LF": 98
+        }
+      ],
+      "excludes": "JSX, CSS and code not instrumented by Node/Vite SSR",
+      "node_console_branches": 94.79
+    }
+  },
+  "backend": {
+    "tests": 391,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "coverage": {
+      "lines": 97.44,
+      "branches": 91.07,
+      "functions": null,
+      "combined": 96.47,
+      "modules": {
+        "backend\\app\\__init__.py": {
+          "covered_lines": 0,
+          "num_statements": 0,
+          "percent_covered": 100.0,
+          "percent_covered_display": "100",
+          "missing_lines": 0,
+          "excluded_lines": 0,
+          "percent_statements_covered": 100.0,
+          "percent_statements_covered_display": "100",
+          "num_branches": 0,
+          "num_partial_branches": 0,
+          "covered_branches": 0,
+          "missing_branches": 0,
+          "percent_branches_covered": 100.0,
+          "percent_branches_covered_display": "100"
+        },
+        "backend\\app\\account_schemas.py": {
+          "covered_lines": 106,
+          "num_statements": 106,
+          "percent_covered": 100.0,
+          "percent_covered_display": "100",
+          "missing_lines": 0,
+          "excluded_lines": 0,
+          "percent_statements_covered": 100.0,
+          "percent_statements_covered_display": "100",
+          "num_branches": 18,
+          "num_partial_branches": 0,
+          "covered_branches": 18,
+          "missing_branches": 0,
+          "percent_branches_covered": 100.0,
+          "percent_branches_covered_display": "100"
+        },
+        "backend\\app\\accounts.py": {
+          "covered_lines": 168,
+          "num_statements": 168,
+          "percent_covered": 100.0,
+          "percent_covered_display": "100",
+          "missing_lines": 0,
+          "excluded_lines": 0,
+          "percent_statements_covered": 100.0,
+          "percent_statements_covered_display": "100",
+          "num_branches": 28,
+          "num_partial_branches": 0,
+          "covered_branches": 28,
+          "missing_branches": 0,
+          "percent_branches_covered": 100.0,
+          "percent_branches_covered_display": "100"
+        },
+        "backend\\app\\admin.py": {
+          "covered_lines": 86,
+          "num_statements": 87,
+          "percent_covered": 98.05825242718447,
+          "percent_covered_display": "98",
+          "missing_lines": 1,
+          "excluded_lines": 0,
+          "percent_statements_covered": 98.85057471264368,
+          "percent_statements_covered_display": "99",
+          "num_branches": 16,
+          "num_partial_branches": 1,
+          "covered_branches": 15,
+          "missing_branches": 1,
+          "percent_branches_covered": 93.75,
+          "percent_branches_covered_display": "94"
+        },
+        "backend\\app\\admin_schemas.py": {
+          "covered_lines": 72,
+          "num_statements": 72,
+          "percent_covered": 100.0,
+          "percent_covered_display": "100",
+          "missing_lines": 0,
+          "excluded_lines": 0,
+          "percent_statements_covered": 100.0,
+          "percent_statements_covered_display": "100",
+          "num_branches": 6,
+          "num_partial_branches": 0,
+          "covered_branches": 6,
+          "missing_branches": 0,
+          "percent_branches_covered": 100.0,
+          "percent_branches_covered_display": "100"
+        },
+        "backend\\app\\brands.py": {
+          "covered_lines": 7,
+          "num_statements": 8,
+          "percent_covered": 80.0,
+          "percent_covered_display": "80",
+          "missing_lines": 1,
+          "excluded_lines": 0,
+          "percent_statements_covered": 87.5,
+          "percent_statements_covered_display": "88",
+          "num_branches": 2,
+          "num_partial_branches": 1,
+          "covered_branches": 1,
+          "missing_branches": 1,
+          "percent_branches_covered": 50.0,
+          "percent_branches_covered_display": "50"
+        },
+        "backend\\app\\cart.py": {
+          "covered_lines": 90,
+          "num_statements": 90,
+          "percent_covered": 100.0,
+          "percent_covered_display": "100",
+          "missing_lines": 0,
+          "excluded_lines": 0,
+          "percent_statements_covered": 100.0,
+          "percent_statements_covered_display": "100",
+          "num_branches": 22,
+          "num_partial_branches": 0,
+          "covered_branches": 22,
+          "missing_branches": 0,
+          "percent_branches_covered": 100.0,
+          "percent_branches_covered_display": "100"
+        },
+        "backend\\app\\catalog.py": {
+          "covered_lines": 77,
+          "num_statements": 79,
+          "percent_covered": 97.24770642201835,
+          "percent_covered_display": "97",
+          "missing_lines": 2,
+          "excluded_lines": 0,
+          "percent_statements_covered": 97.46835443037975,
+          "percent_statements_covered_display": "97",
+          "num_branches": 30,
+          "num_partial_branches": 1,
+          "covered_branches": 29,
+          "missing_branches": 1,
+          "percent_branches_covered": 96.66666666666667,
+          "percent_branches_covered_display": "97"
+        },
+        "backend\\app\\database.py": {
+          "covered_lines": 34,
+          "num_statements": 47,
+          "percent_covered": 65.67164179104478,
+          "percent_covered_display": "66",
+          "missing_lines": 13,
+          "excluded_lines": 0,
+          "percent_statements_covered": 72.34042553191489,
+          "percent_statements_covered_display": "72",
+          "num_branches": 20,
+          "num_partial_branches": 6,
+          "covered_branches": 10,
+          "missing_branches": 10,
+          "percent_branches_covered": 50.0,
+          "percent_branches_covered_display": "50"
+        },
+        "backend\\app\\errors.py": {
+          "covered_lines": 38,
+          "num_statements": 38,
+          "percent_covered": 100.0,
+          "percent_covered_display": "100",
+          "missing_lines": 0,
+          "excluded_lines": 0,
+          "percent_statements_covered": 100.0,
+          "percent_statements_covered_display": "100",
+          "num_branches": 12,
+          "num_partial_branches": 0,
+          "covered_branches": 12,
+          "missing_branches": 0,
+          "percent_branches_covered": 100.0,
+          "percent_branches_covered_display": "100"
+        },
+        "backend\\app\\favorites.py": {
+          "covered_lines": 16,
+          "num_statements": 26,
+          "percent_covered": 57.142857142857146,
+          "percent_covered_display": "57",
+          "missing_lines": 10,
+          "excluded_lines": 0,
+          "percent_statements_covered": 61.53846153846154,
+          "percent_statements_covered_display": "62",
+          "num_branches": 2,
+          "num_partial_branches": 0,
+          "covered_branches": 0,
+          "missing_branches": 2,
+          "percent_branches_covered": 0.0,
+          "percent_branches_covered_display": "0"
+        },
+        "backend\\app\\main.py": {
+          "covered_lines": 52,
+          "num_statements": 53,
+          "percent_covered": 96.61016949152543,
+          "percent_covered_display": "97",
+          "missing_lines": 1,
+          "excluded_lines": 0,
+          "percent_statements_covered": 98.11320754716981,
+          "percent_statements_covered_display": "98",
+          "num_branches": 6,
+          "num_partial_branches": 1,
+          "covered_branches": 5,
+          "missing_branches": 1,
+          "percent_branches_covered": 83.33333333333333,
+          "percent_branches_covered_display": "83"
+        },
+        "backend\\app\\models.py": {
+          "covered_lines": 106,
+          "num_statements": 106,
+          "percent_covered": 100.0,
+          "percent_covered_display": "100",
+          "missing_lines": 0,
+          "excluded_lines": 0,
+          "percent_statements_covered": 100.0,
+          "percent_statements_covered_display": "100",
+          "num_branches": 0,
+          "num_partial_branches": 0,
+          "covered_branches": 0,
+          "missing_branches": 0,
+          "percent_branches_covered": 100.0,
+          "percent_branches_covered_display": "100"
+        },
+        "backend\\app\\order_schemas.py": {
+          "covered_lines": 87,
+          "num_statements": 87,
+          "percent_covered": 100.0,
+          "percent_covered_display": "100",
+          "missing_lines": 0,
+          "excluded_lines": 0,
+          "percent_statements_covered": 100.0,
+          "percent_statements_covered_display": "100",
+          "num_branches": 4,
+          "num_partial_branches": 0,
+          "covered_branches": 4,
+          "missing_branches": 0,
+          "percent_branches_covered": 100.0,
+          "percent_branches_covered_display": "100"
+        },
+        "backend\\app\\orders.py": {
+          "covered_lines": 118,
+          "num_statements": 121,
+          "percent_covered": 96.07843137254902,
+          "percent_covered_display": "96",
+          "missing_lines": 3,
+          "excluded_lines": 0,
+          "percent_statements_covered": 97.52066115702479,
+          "percent_statements_covered_display": "98",
+          "num_branches": 32,
+          "num_partial_branches": 3,
+          "covered_branches": 29,
+          "missing_branches": 3,
+          "percent_branches_covered": 90.625,
+          "percent_branches_covered_display": "91"
+        },
+        "backend\\app\\postal.py": {
+          "covered_lines": 27,
+          "num_statements": 27,
+          "percent_covered": 100.0,
+          "percent_covered_display": "100",
+          "missing_lines": 0,
+          "excluded_lines": 0,
+          "percent_statements_covered": 100.0,
+          "percent_statements_covered_display": "100",
+          "num_branches": 8,
+          "num_partial_branches": 0,
+          "covered_branches": 8,
+          "missing_branches": 0,
+          "percent_branches_covered": 100.0,
+          "percent_branches_covered_display": "100"
+        },
+        "backend\\app\\schemas.py": {
+          "covered_lines": 64,
+          "num_statements": 64,
+          "percent_covered": 100.0,
+          "percent_covered_display": "100",
+          "missing_lines": 0,
+          "excluded_lines": 0,
+          "percent_statements_covered": 100.0,
+          "percent_statements_covered_display": "100",
+          "num_branches": 2,
+          "num_partial_branches": 0,
+          "covered_branches": 2,
+          "missing_branches": 0,
+          "percent_branches_covered": 100.0,
+          "percent_branches_covered_display": "100"
+        },
+        "backend\\app\\security.py": {
+          "covered_lines": 68,
+          "num_statements": 69,
+          "percent_covered": 97.6470588235294,
+          "percent_covered_display": "98",
+          "missing_lines": 1,
+          "excluded_lines": 0,
+          "percent_statements_covered": 98.55072463768116,
+          "percent_statements_covered_display": "99",
+          "num_branches": 16,
+          "num_partial_branches": 1,
+          "covered_branches": 15,
+          "missing_branches": 1,
+          "percent_branches_covered": 93.75,
+          "percent_branches_covered_display": "94"
+        }
+      }
+    },
+    "passed": 391
+  },
+  "browser": {
+    "checkout": {
+      "passed": true,
+      "checks": [
+        "visitor cart, authentication redirect and return to checkout; address from real API",
+        "PIX, free shipping, one POST on double click, confirmation reload, own history, details and browser back",
+        "PIX clipboard/timer/visual approval; boleto clipboard/local PDF/visual compensation; no extra orders or stock movement",
+        "real response delayed beyond timeout after SQL execution; reload and exact idempotent replay HTTP 200; stock once; second-tab cart edit preserved",
+        "mobile history and simulated card confirmation without card data; all three real payment methods",
+        "logout and second real account: empty own history and foreign order unavailable"
+      ],
+      "results": {},
+      "responseMocks": false,
+      "isolation": {
+        "outer_transaction_rolled_back": true,
+        "domain_snapshot_preserved": true,
+        "catalog_source_preserved": true,
+        "official_products_and_stock_preserved": true,
+        "real_http_handlers_and_postgresql": true,
+        "transport_delay_only": true
+      }
+    },
+    "admin_favorites": {
+      "passed": true,
+      "checks": [
+        "visitor redirected to login with safe return; no admin requests",
+        "real favorites add and authenticated listing under rollback",
+        "real create, decimal validation, confirmation, direct edit URL, absolute stock and logical deactivation; inactive listed and public API 404",
+        "real customer order remains historically unchanged after product edits, colors, stock and deactivation",
+        "six real API endpoints: visitor 401 and common user 403; UI blocks all administrative routes without private rendering",
+        "mobile table scrolling; live database role revocation returns 403 and hides private content without a new login"
+      ],
+      "results": {},
+      "responseMocks": false,
+      "isolation": {
+        "outer_transaction_rolled_back": true,
+        "domain_snapshot_preserved": true,
+        "official_products_stock_and_orders_preserved": true,
+        "catalog_source_preserved": true,
+        "no_permanent_admin_or_test_users": true,
+        "real_http_handlers_and_postgresql": true,
+        "response_mocks": false
+      }
+    },
+    "stabilization": {
+      "passed": true,
+      "checks": [],
+      "results": {
+        "authentication": {
+          "httpOnly": true,
+          "noPersistedTokens": true,
+          "csrfMissingStatus": 403
+        },
+        "EST001": {
+          "exactABSequence": true,
+          "originalAndReplaySameKeyAndBody": true,
+          "staleRecoveryAdditionalPosts": 0,
+          "realOrdersAfterRecovery": 1,
+          "stockAfterRecovery": 49,
+          "identicalNewCartPreserved": true,
+          "replayStatus": 200
+        },
+        "EST002BeforeSend": {
+          "additionalPostsDuringFailure": 0,
+          "sendingExited": true,
+          "cartPreserved": true
+        },
+        "EST002AfterResponse": {
+          "sendingExited": true,
+          "cartRetainedUntilSafeReceipt": true,
+          "recoverySameKeyAndBody": true,
+          "realOrders": 3,
+          "stock": 47
+        },
+        "EST002Rejection": {
+          "realApiStatus": 409,
+          "sendingExited": true,
+          "noAutomaticResubmit": true,
+          "cartPreserved": true,
+          "realOrdersUnchanged": 3
+        },
+        "renewal": {
+          "expiredJwtStatus": 401,
+          "refreshRequests": 2,
+          "maximumConcurrent": 1,
+          "errors": 0,
+          "clockFixture": true
+        },
+        "userIsolation": {
+          "logoutObservedByOtherTab": true,
+          "cookieRemoved": true,
+          "otherUserOrderHidden": true,
+          "ownHistoryEmpty": true,
+          "cartPreserved": true
+        },
+        "EST003": {
+          "invalidIdentifierProductRequests": 0,
+          "correctInvalidUrlMessage": true,
+          "validProductLoaded": true,
+          "missingProduct404Preserved": true,
+          "controlledOfflineMessagePreserved": true,
+          "realCatalogAndCartRevalidated": true
+        }
+      },
+      "responseMocks": false,
+      "isolation": {
+        "outer_transaction_rolled_back": true,
+        "domain_snapshot_preserved": true,
+        "official_products_stock_users_and_orders_preserved": true,
+        "catalog_source_preserved": true,
+        "real_handlers_and_postgresql": true,
+        "response_mocks": false,
+        "controlled_transport_clock_and_fixture_stock_only": true
+      }
+    },
+    "public": {
+      "passed": true,
+      "responseMocks": false,
+      "readOnly": true,
+      "productCount": 45,
+      "categoryCount": 6,
+      "decodedImages": 85,
+      "checks": [
+        "Home exibe somente destaques com estoque disponível",
+        "Todos os arquivos locais das combinações de cores decodificam no Chrome",
+        "Catálogo, busca por nome e descrição, categoria/preço, quatro ordenações e paginação correspondem à API real",
+        "Marcas compatíveis nas categorias atuais",
+        "Detalhes atualizam a imagem da cor escolhida",
+        "Nenhuma exceção JavaScript nos fluxos públicos"
+      ]
+    }
+  },
+  "build": {
+    "imports_checked": 211,
+    "case_errors": [],
+    "localhost_url_in_production_js": false,
+    "bundle_has_https_example": true,
+    "local_secret_in_bundle": false,
+    "public_assets_verified": 87,
+    "build_files": [
+      {
+        "path": "frontend/dist/index.html",
+        "bytes": 403
+      },
+      {
+        "path": "frontend/dist/product-placeholder.svg",
+        "bytes": 618
+      },
+      {
+        "path": "frontend/dist/assets/index-F8tcBZA6.js",
+        "bytes": 369694
+      },
+      {
+        "path": "frontend/dist/assets/index-NokAjBst.css",
+        "bytes": 60079
+      },
+      {
+        "path": "frontend/dist/images/home/travel-hero.webp",
+        "bytes": 67594
+      },
+      {
+        "path": "frontend/dist/images/products/al-001-cinza.webp",
+        "bytes": 81322
+      },
+      {
+        "path": "frontend/dist/images/products/al-001.webp",
+        "bytes": 54472
+      },
+      {
+        "path": "frontend/dist/images/products/al-002-verde.webp",
+        "bytes": 37560
+      },
+      {
+        "path": "frontend/dist/images/products/al-002.webp",
+        "bytes": 18360
+      },
+      {
+        "path": "frontend/dist/images/products/ct-001-marrom.webp",
+        "bytes": 64052
+      },
+      {
+        "path": "frontend/dist/images/products/ct-001.webp",
+        "bytes": 30864
+      },
+      {
+        "path": "frontend/dist/images/products/ct-002-preto.webp",
+        "bytes": 107084
+      },
+      {
+        "path": "frontend/dist/images/products/ct-002.webp",
+        "bytes": 93818
+      },
+      {
+        "path": "frontend/dist/images/products/ct-003-preto.webp",
+        "bytes": 78352
+      },
+      {
+        "path": "frontend/dist/images/products/ct-003-vinho.webp",
+        "bytes": 78210
+      },
+      {
+        "path": "frontend/dist/images/products/ct-003.webp",
+        "bytes": 60506
+      },
+      {
+        "path": "frontend/dist/images/products/ct-004-preto.webp",
+        "bytes": 47842
+      },
+      {
+        "path": "frontend/dist/images/products/ct-004.webp",
+        "bytes": 51046
+      },
+      {
+        "path": "frontend/dist/images/products/dl-001-preto.webp",
+        "bytes": 59560
+      },
+      {
+        "path": "frontend/dist/images/products/dl-001.webp",
+        "bytes": 40766
+      },
+      {
+        "path": "frontend/dist/images/products/es-001.webp",
+        "bytes": 73918
+      },
+      {
+        "path": "frontend/dist/images/products/es-002.webp",
+        "bytes": 69508
+      },
+      {
+        "path": "frontend/dist/images/products/es-003.webp",
+        "bytes": 106050
+      },
+      {
+        "path": "frontend/dist/images/products/es-004.webp",
+        "bytes": 67554
+      },
+      {
+        "path": "frontend/dist/images/products/es-005.webp",
+        "bytes": 93722
+      },
+      {
+        "path": "frontend/dist/images/products/es-006.webp",
+        "bytes": 49808
+      },
+      {
+        "path": "frontend/dist/images/products/es-007.webp",
+        "bytes": 35340
+      },
+      {
+        "path": "frontend/dist/images/products/es-008.webp",
+        "bytes": 112710
+      },
+      {
+        "path": "frontend/dist/images/products/es-009.webp",
+        "bytes": 99814
+      },
+      {
+        "path": "frontend/dist/images/products/gt-001-azul.webp",
+        "bytes": 14852
+      },
+      {
+        "path": "frontend/dist/images/products/gt-001.webp",
+        "bytes": 7322
+      },
+      {
+        "path": "frontend/dist/images/products/gt-002-preto.webp",
+        "bytes": 12556
+      },
+      {
+        "path": "frontend/dist/images/products/gt-002.webp",
+        "bytes": 7914
+      },
+      {
+        "path": "frontend/dist/images/products/gt-003-rosa.webp",
+        "bytes": 8118
+      },
+      {
+        "path": "frontend/dist/images/products/gt-003.webp",
+        "bytes": 5052
+      },
+      {
+        "path": "frontend/dist/images/products/gt-004-azul.webp",
+        "bytes": 16556
+      },
+      {
+        "path": "frontend/dist/images/products/gt-004.webp",
+        "bytes": 9402
+      },
+      {
+        "path": "frontend/dist/images/products/gt-005-preto.webp",
+        "bytes": 9540
+      },
+      {
+        "path": "frontend/dist/images/products/gt-005.webp",
+        "bytes": 7468
+      },
+      {
+        "path": "frontend/dist/images/products/kv-001.webp",
+        "bytes": 24284
+      },
+      {
+        "path": "frontend/dist/images/products/mc-001-grafite.webp",
+        "bytes": 104966
+      },
+      {
+        "path": "frontend/dist/images/products/mc-001.webp",
+        "bytes": 54206
+      },
+      {
+        "path": "frontend/dist/images/products/mc-002-cinza.webp",
+        "bytes": 78060
+      },
+      {
+        "path": "frontend/dist/images/products/mc-002-preto.webp",
+        "bytes": 56984
+      },
+      {
+        "path": "frontend/dist/images/products/mc-002.webp",
+        "bytes": 42068
+      },
+      {
+        "path": "frontend/dist/images/products/mc-003-preto.webp",
+        "bytes": 76992
+      },
+      {
+        "path": "frontend/dist/images/products/mc-003.webp",
+        "bytes": 63612
+      },
+      {
+        "path": "frontend/dist/images/products/mc-004-verde.webp",
+        "bytes": 60816
+      },
+      {
+        "path": "frontend/dist/images/products/mc-004.webp",
+        "bytes": 32728
+      },
+      {
+        "path": "frontend/dist/images/products/mc-005-preto.webp",
+        "bytes": 41502
+      },
+      {
+        "path": "frontend/dist/images/products/mc-005-rosa.webp",
+        "bytes": 58544
+      },
+      {
+        "path": "frontend/dist/images/products/mc-005.webp",
+        "bytes": 39650
+      },
+      {
+        "path": "frontend/dist/images/products/md-001-azul.webp",
+        "bytes": 44754
+      },
+      {
+        "path": "frontend/dist/images/products/md-001.webp",
+        "bytes": 27280
+      },
+      {
+        "path": "frontend/dist/images/products/md-002-cinza.webp",
+        "bytes": 59056
+      },
+      {
+        "path": "frontend/dist/images/products/md-002.webp",
+        "bytes": 30552
+      },
+      {
+        "path": "frontend/dist/images/products/ml-001-azul.webp",
+        "bytes": 38186
+      },
+      {
+        "path": "frontend/dist/images/products/ml-001.webp",
+        "bytes": 30876
+      },
+      {
+        "path": "frontend/dist/images/products/ml-002-cinza.webp",
+        "bytes": 40578
+      },
+      {
+        "path": "frontend/dist/images/products/ml-002-preto.webp",
+        "bytes": 48168
+      },
+      {
+        "path": "frontend/dist/images/products/ml-002.webp",
+        "bytes": 34722
+      },
+      {
+        "path": "frontend/dist/images/products/ml-003-preto.webp",
+        "bytes": 34992
+      },
+      {
+        "path": "frontend/dist/images/products/ml-003.webp",
+        "bytes": 24070
+      },
+      {
+        "path": "frontend/dist/images/products/ml-004-azul.webp",
+        "bytes": 30924
+      },
+      {
+        "path": "frontend/dist/images/products/ml-004-preto.webp",
+        "bytes": 37154
+      },
+      {
+        "path": "frontend/dist/images/products/ml-004.webp",
+        "bytes": 23124
+      },
+      {
+        "path": "frontend/dist/images/products/ml-005-preto.webp",
+        "bytes": 34670
+      },
+      {
+        "path": "frontend/dist/images/products/ml-005.webp",
+        "bytes": 27934
+      },
+      {
+        "path": "frontend/dist/images/products/nc-001-bege.webp",
+        "bytes": 82406
+      },
+      {
+        "path": "frontend/dist/images/products/nc-001.webp",
+        "bytes": 41058
+      },
+      {
+        "path": "frontend/dist/images/products/nc-002.webp",
+        "bytes": 22518
+      },
+      {
+        "path": "frontend/dist/images/products/nc-003-cinza.webp",
+        "bytes": 77896
+      },
+      {
+        "path": "frontend/dist/images/products/nc-003.webp",
+        "bytes": 58956
+      },
+      {
+        "path": "frontend/dist/images/products/or-001-cinza.webp",
+        "bytes": 54098
+      },
+      {
+        "path": "frontend/dist/images/products/or-001.webp",
+        "bytes": 34212
+      },
+      {
+        "path": "frontend/dist/images/products/or-002-preto.webp",
+        "bytes": 67980
+      },
+      {
+        "path": "frontend/dist/images/products/or-002.webp",
+        "bytes": 63280
+      },
+      {
+        "path": "frontend/dist/images/products/or-003-bege.webp",
+        "bytes": 64950
+      },
+      {
+        "path": "frontend/dist/images/products/or-003.webp",
+        "bytes": 43132
+      },
+      {
+        "path": "frontend/dist/images/products/pb-001-branco.webp",
+        "bytes": 14992
+      },
+      {
+        "path": "frontend/dist/images/products/pb-001.webp",
+        "bytes": 14990
+      },
+      {
+        "path": "frontend/dist/images/products/pb-002.webp",
+        "bytes": 14938
+      },
+      {
+        "path": "frontend/dist/images/products/pb-003-branco.webp",
+        "bytes": 11288
+      },
+      {
+        "path": "frontend/dist/images/products/pb-003.webp",
+        "bytes": 11910
+      },
+      {
+        "path": "frontend/dist/images/products/tg-001-preto.webp",
+        "bytes": 17474
+      },
+      {
+        "path": "frontend/dist/images/products/tg-001-vermelho.webp",
+        "bytes": 24868
+      },
+      {
+        "path": "frontend/dist/images/products/tg-001.webp",
+        "bytes": 18024
+      },
+      {
+        "path": "frontend/dist/images/products/tg-002-rosa.webp",
+        "bytes": 18920
+      },
+      {
+        "path": "frontend/dist/images/products/tg-002-verde.webp",
+        "bytes": 25808
+      },
+      {
+        "path": "frontend/dist/images/products/tg-002.webp",
+        "bytes": 15084
+      }
+    ],
+    "cartstore_remote_origin_blocked_pending_approval": false,
+    "backup_files_restored_and_verified": 582
+  },
+  "backend_startup": {
+    "production_asgi_with_real_qa_database": true,
+    "portable_qa_uvicorn_startup": true,
+    "production_docs_disabled": true,
+    "explicit_cors_allowlist": true,
+    "secure_cookie_settings": true,
+    "database_transport": "Loopback QA; real remote TLS awaits infrastructure",
+    "public_https_not_validated": true
+  },
+  "blockers": [],
+  "preserved_files": {
+    "backend/.env": true,
+    "frontend/.env": true,
+    "frontend/src/cart/cartStore.js": false
+  },
+  "preserved_files_note": "cartStore configuration changed under explicit PUB-001 approval; other cart behavior preserved by regression.",
+  "pub001": {
+    "status": "resolved",
+    "explicit_approval": true,
+    "database_unchanged": true,
+    "domain_snapshot_sha256": "f15e2c0d2cf8ee9bd4284e307dbf2ad7468e8840765589d0a31892bac87f8366",
+    "external_https_transport": "Controlled injected transport only; no external requests",
+    "quote_url": "https://api.example.invalid:8443/api/v1/cart/quote",
+    "http_remote_rejected": true,
+    "production_no_fallback": true,
+    "development_loopback_preserved": true,
+    "frontend_added_tests": 4,
+    "frontend_updated_tests": 1,
+    "backend_suite_repeated": false,
+    "browser": {
+      "passed": true,
+      "services": "Real local FastAPI/PostgreSQL/Vite",
+      "responseMocks": false,
+      "databaseWrites": false,
+      "quoteRequests": [
+        {
+          "url": "http://localhost:8000/api/v1/cart/quote",
+          "method": "POST"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/cart/quote",
+          "method": "POST"
+        },
+        {
+          "url": "http://localhost:8000/api/v1/cart/quote",
+          "method": "POST"
+        }
+      ],
+      "quoteStatuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "checks": [
+        "Product addition with real quote",
+        "Cart reload preserves items",
+        "Checkout redirects visitor to login with return URL and preserves cart"
+      ],
+      "limitations": "No authenticated order created; full checkout/idempotency regression covered by frontend suite and prior isolated integration baseline."
+    },
+    "remaining": {
+      "PUB-003": "Mitigated, files must be reviewed before first commit",
+      "PUB-004": "Pending installer review before provisioning",
+      "PUB-005": "Pending public HTTPS, database TLS and cookie validation",
+      "PUB-006": "Pending infrastructure abuse limits",
+      "PUB-007": "Pending future TestClient compatibility review"
+    }
+  }
+}

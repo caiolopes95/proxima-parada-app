@@ -1,0 +1,69 @@
+{
+  "delivery": "4.2",
+  "date": "2026-12-02",
+  "verdict": "APROVADA COM RESSALVAS",
+  "repository": {
+    "owner": "caiolopes95",
+    "name": "proxima-parada",
+    "url": "https://github.com/caiolopes95/proxima-parada",
+    "visibility": "PRIVATE"
+  },
+  "git": {
+    "version": "2.45.2.windows.1",
+    "github_cli_installed": false,
+    "credential_manager": "2.5.0",
+    "global_configuration_changed": false,
+    "personal_identity_confirmed": true,
+    "first_commit": "baa9f7cc18d1d3e7403a9adaea4e5a4db6b3ec32",
+    "first_commit_date": "2026-12-02T00:49:20-03:00",
+    "first_commit_message": "chore: establish initial project baseline for deployment",
+    "initial_files": 297,
+    "initial_blob_bytes": 7230199,
+    "branches": [
+      "main",
+      "develop"
+    ],
+    "annotated_tag": "v0.1.0",
+    "final_commit_lookup": "git rev-parse main; git rev-parse develop; git rev-parse v0.1.0^{commit}"
+  },
+  "security": {
+    "identified_real_credentials": 0,
+    "alerts_reviewed": 12,
+    "staging_reviewed": true,
+    "historical_pdfs_excluded": 2,
+    "product_images_reviewed": 85,
+    "hero_images_reviewed": 1,
+    "prototype_reviewed": true,
+    "xlsx_xml_reviewed": true,
+    "forensic_ocr": false
+  },
+  "validation": {
+    "initial_push_main": true,
+    "initial_remote_clone_verified": true,
+    "final_refs_require_operational_confirmation": true,
+    "reconstruction_executed": false,
+    "database_operations_executed": false,
+    "functional_changes": false,
+    "dependency_changes": false
+  },
+  "prior_baseline": {
+    "backend_passed": 391,
+    "frontend_passed": 203,
+    "total": 594,
+    "backend_line_coverage": 97.44,
+    "frontend_line_coverage": 96.73,
+    "backend_run": "Before frontend-only PUB-001 fix",
+    "rerun_in_4_2": false
+  },
+  "pending": {
+    "PUB-001": "Corrected",
+    "PUB-002": "Corrected",
+    "PUB-003": "Resolved within reviewed versioning scope; keep reviewing new changes",
+    "PUB-004": "Installer review pending",
+    "PUB-005": "Public HTTPS/database TLS/cookies pending",
+    "PUB-006": "Abuse protection pending",
+    "PUB-007": "Future TestClient compatibility pending"
+  },
+  "cost_brl": 0,
+  "infrastructure_started": false
+}
